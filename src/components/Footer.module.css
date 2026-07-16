@@ -1,0 +1,86 @@
+.footer {
+  background: #041a16;
+  padding: 4rem 1.5rem 2rem;
+}
+
+.footerInner { max-width: 1280px; margin: 0 auto; }
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  margin-bottom: 2rem;
+}
+
+.footerBrand p {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.8;
+  margin-top: 1rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.logoIcon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, #0a7c6e, #12a08e);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.logoName { font-size: 1.4rem; font-weight: 800; color: white; }
+.logoTagline { font-size: 0.62rem; color: rgba(255,255,255,0.4); font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; }
+
+.social { display: flex; gap: 10px; margin-top: 1.5rem; }
+
+.socialBtn {
+  width: 38px; height: 38px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.socialBtn:hover { background: #0a7c6e; color: white; transform: translateY(-3px); }
+
+.colTitle { font-size: 0.9rem; font-weight: 700; color: white; margin-bottom: 1.2rem; }
+
+.links { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+
+.links a {
+  text-decoration: none;
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.5);
+  transition: all 0.3s ease;
+  display: flex; align-items: center; gap: 6px;
+}
+
+.links a i { font-size: 0.65rem; color: #12a08e; }
+.links a:hover { color: #ffd166; transform: translateX(4px); }
+
+.footerBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footerBottom p { font-size: 0.8rem; color: rgba(255,255,255,0.35); }
+.footerBottom a { color: #12a08e; text-decoration: none; }
+
+@media (max-width: 1024px) { .footerGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 768px) { .footerGrid { grid-template-columns: 1fr; gap: 2rem; } }

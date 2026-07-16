@@ -1,0 +1,77 @@
+.services { background: #ffffff; }
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+}
+
+.serviceCard {
+  background: white;
+  border-radius: 18px;
+  padding: 2.2rem;
+  border: 1.5px solid rgba(10,124,110,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.serviceCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0a7c6e, #12a08e);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(10,124,110,0.18);
+  border-color: rgba(10,124,110,0.2);
+}
+
+.serviceCard:hover::before { opacity: 1; }
+
+.serviceIcon {
+  width: 60px; height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.4rem;
+  transition: all 0.3s ease;
+}
+
+.serviceCard:hover .serviceIcon { transform: scale(1.1) rotate(5deg); }
+
+.iconTeal { background: #e0f4f1; color: #0a7c6e; }
+.iconBlue { background: #e0edf9; color: #1a70c8; }
+.iconPurple { background: #ece8f8; color: #6c4de6; }
+.iconOrange { background: #fff2df; color: #e07b00; }
+.iconPink { background: #fde8f0; color: #c2185b; }
+.iconIndigo { background: #e8eaf6; color: #3949ab; }
+
+.serviceTitle { font-size: 1.15rem; font-weight: 700; color: #1a2c3d; margin-bottom: 0.7rem; }
+.serviceDesc { font-size: 0.88rem; color: #4a6278; line-height: 1.7; margin-bottom: 1.2rem; }
+
+.serviceTags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  background: #f4f8f7;
+  color: #4a6278;
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .servicesGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .servicesGrid { grid-template-columns: 1fr; }
+}

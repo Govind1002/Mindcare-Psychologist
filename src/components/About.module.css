@@ -1,0 +1,64 @@
+.about { background: #eef6f5; }
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.aboutImgWrap { position: relative; }
+
+.aboutImgCard {
+  background: white;
+  border-radius: 2rem;
+  padding: 1rem;
+  box-shadow: 0 8px 32px rgba(10,124,110,0.10);
+}
+
+.aboutImgCard img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 1.5rem;
+  display: block;
+}
+
+.aboutBadge {
+  position: absolute;
+  bottom: -20px; right: -20px;
+  background: linear-gradient(135deg, #0a7c6e, #12a08e);
+  color: white;
+  padding: 16px 22px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(10,124,110,0.35);
+  text-align: center;
+}
+
+.aboutBadgeNum { font-size: 2rem; font-weight: 800; line-height: 1; }
+.aboutBadgeText { font-size: 0.72rem; font-weight: 500; opacity: 0.9; margin-top: 3px; }
+
+.qualifications { display: flex; flex-direction: column; gap: 1rem; margin: 2rem 0; }
+
+.qualItem { display: flex; align-items: flex-start; gap: 12px; }
+
+.qualIcon {
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  background: rgba(10,124,110,0.1);
+  display: flex; align-items: center; justify-content: center;
+  color: #0a7c6e;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.qualTitle { font-weight: 600; font-size: 0.92rem; color: #1a2c3d; }
+.qualSub { font-size: 0.8rem; color: #7a94a8; margin-top: 1px; }
+
+.aboutButtons { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.aboutContent { display: flex; flex-direction: column; gap: 0.5rem; }
+
+@media (max-width: 768px) {
+  .aboutGrid { grid-template-columns: 1fr; gap: 3rem; }
+}

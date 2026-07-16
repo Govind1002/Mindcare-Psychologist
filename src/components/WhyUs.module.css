@@ -1,0 +1,40 @@
+.why { background: #ffffff; }
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.whyCard {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: #f4f8f7;
+  border-radius: 18px;
+  transition: all 0.3s ease;
+  border: 1.5px solid transparent;
+}
+
+.whyCard:hover {
+  background: white;
+  border-color: rgba(10,124,110,0.15);
+  box-shadow: 0 8px 32px rgba(10,124,110,0.10);
+  transform: translateY(-5px);
+}
+
+.whyIcon {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0a7c6e, #12a08e);
+  display: flex; align-items: center; justify-content: center;
+  color: white;
+  font-size: 1.3rem;
+  margin: 0 auto 1.2rem;
+  box-shadow: 0 6px 16px rgba(10,124,110,0.3);
+}
+
+.whyTitle { font-weight: 700; font-size: 1rem; color: #1a2c3d; margin-bottom: 0.5rem; }
+.whyDesc { font-size: 0.83rem; color: #4a6278; line-height: 1.6; }
+
+@media (max-width: 1024px) { .whyGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .whyGrid { grid-template-columns: 1fr 1fr; } }

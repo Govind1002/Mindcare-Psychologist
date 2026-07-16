@@ -1,0 +1,28 @@
+.trustBar {
+  background: #0a7c6e;
+  padding: 1.2rem 1.5rem;
+}
+
+.trustInner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.trustItem i { font-size: 1.1rem; color: #ffd166; }
+.trustItem span { font-size: 0.85rem; font-weight: 500; }
+
+@media (max-width: 768px) {
+  .trustInner { gap: 1.5rem; }
+}
